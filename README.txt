@@ -23,3 +23,4 @@ VIVID WEATHER — PWA STARTER
 - Не включены пока: полноценный метеорадар, спутниковый слой, push-уведомления, синхронизация аккаунта, серверная база данных, погодные предупреждения госслужб. Это следующие этапы.
 - Хранение настроек и избранного локальное в браузере.
 - Не предназначено для критических решений и чрезвычайных ситуаций.
+\n\nBranding update: added transparent Vivid Weather logo (vivid-logo.png), updated PWA icons (icon-192.png and icon-512.png), header branding, and service worker cache version.\n
